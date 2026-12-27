@@ -13,7 +13,7 @@ export const MODELS=[
 export const parse=id=>{const p=String(id).split('-');return p.length===3&&Object.hasOwn(CASE,p[0])&&Object.hasOwn(DIAL,p[1])&&Object.hasOwn(STRAP,p[2])?{c:p[0],d:p[1],s:p[2]}:null};
 export const model=id=>MODELS.find(m=>m.cfg===id);
 export const price=id=>{const p=parse(id);return BASE+CASE[p.c].p+STRAP[p.s].p};
-export const eur=c=>(c/100).toFixed(2).replace('.',',')+' €';
+export const eur=c=>(c/100).toFixed(2).replace('.',',')+' €';
 export const describe=id=>{const p=parse(id);return `${CASE[p.c].n} корпус, ${DIAL[p.d].n.toLowerCase()} циферблат, ${STRAP[p.s].n.toLowerCase()}`.replace('Стомана корпус','Стоманен корпус').replace('Розово злато корпус','Корпус розово злато')};
 export const title=id=>model(id)?.n||'Твоята Сверка';
 // знаците и стрелките вървят с корпуса; върху черен корпус с тъмен циферблат са стоманени, за да се четат
