@@ -1,3 +1,4 @@
+import {steps} from './steps.js';
 import {$,$$,add,once} from './shop.js';
 import {MODELS,CASE,DIAL,STRAP,TINT,parse,price,eur,title,layers} from './data.js';
 import {sync,calm} from './clock.js';
@@ -30,3 +31,5 @@ const q=parse(new URLSearchParams(location.search).get('c')||'');if(q){F.element
 F.addEventListener('change',upd);F.addEventListener('submit',e=>e.preventDefault());upd();
 /* --- показва секциите веднъж --- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.25});$$('.lines').forEach(e=>io.observe(e));
+// един скрол, цялата анимация
+steps(X,{ms:2500});
