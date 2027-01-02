@@ -6,7 +6,7 @@ const R='M4 12h16M14 6l6 6-6 6',Lf='M20 12H4M10 6l-6 6 6 6',Dn='M12 4v16M6 14l6 
 const tint=m=>TINT[parse(m.cfg).d],LINKS=[['otvatre','Отвътре'],['sglobi','Сглоби свой'],['kolektsiya','Часовници'],['vaprosi','Въпроси']];
 writeFileSync('assets/icon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="32" fill="#0a0b0c"/><path d="M32 34L21 22M32 34L46 24" stroke="#f1f3f4" stroke-width="5" stroke-linecap="round"/><path d="M32 40V12" stroke="#f5b301" stroke-width="3" stroke-linecap="round"/></svg>\n');
 const page=({title,desc,body,js='page',cls=''})=>`<!doctype html>
-<html lang="bg" class="nojs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="bg" class="nojs"><head><meta charset="utf-8"><script src="js/lang.js?v=1"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${title}</title><meta name="description" content="${desc}"><meta name="robots" content="noindex">
 <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${B.url}assets/og.jpg"><meta property="og:locale" content="bg_BG">
 <meta name="theme-color" content="#0a0b0c"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
